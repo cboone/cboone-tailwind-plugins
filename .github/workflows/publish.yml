@@ -6,7 +6,7 @@ on:
 
 jobs:
   publish:
-    uses: cboone/gh-actions/.github/workflows/npm-publish.yml@v1
+    uses: cboone/gh-actions/.github/workflows/npm-publish.yml@ddcb48c0270025388a1a18012271f918948df6e9 # v1
     with:
       node-version: "20"
     secrets:
