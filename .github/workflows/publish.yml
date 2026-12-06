@@ -8,6 +8,6 @@ jobs:
   publish:
     uses: cboone/gh-actions/.github/workflows/npm-publish.yml@ddcb48c0270025388a1a18012271f918948df6e9 # v1
     with:
-      node-version: "20"
+      node-version: "24"
     secrets:
       NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
